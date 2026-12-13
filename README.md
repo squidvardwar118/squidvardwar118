@@ -63,8 +63,6 @@ const ME: Dev = Dev {
 
 <img src="https://streak-stats.demolab.com?user=squidvardwar118&theme=tokyonight&background=0d1117&ring=dc2626&fire=dc2626&currStreakLabel=dc2626&border=30363d" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=squidvardwar118&bg_color=0d1117&color=c9d1d9&line=dc2626&point=ffffff&area=true&area_color=dc2626&hide_border=true" />
-
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:dc2626,50:7f1d1d,100:0d1117&height=110&section=footer" width="100%"/>
